@@ -6,7 +6,7 @@
   "scripts": {
     "dev": "npx -y serve .",
     "start": "npx -y serve .",
-    "build": "cp index.html public/ && cp -r assets public/ && rm -rf public/unstuckmethod && cp -r unstuckmethod public/"
+    "build": "cp index.html public/ && cp -r assets public/ && rm -rf public/unstuckmethod && cp -r unstuckmethod public/ && rm -rf public/vsl && cp -r vsl public/"
   },
   "keywords": [
     "seen-in-30",
